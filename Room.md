@@ -7,6 +7,7 @@ Rooms are Grids of Tiles. There are many different kinds of rooms, and they can 
 Passages are a specific kind of room. There are a finite number of passages, each with their own unique set of configurations available to them. Passages are used as connectors between other rooms in dungeons.
 
 ### Passage 1
+Continue straight 30ft. No doors or side passages.
 
 #### Basic Shapes
 
@@ -45,10 +46,8 @@ or
 # #   # #
 ```
 
-#### Configurations
-* Continue straight 30ft. No doors or side passages
-
 ### Passage 2
+Continue straight 20ft. Door to the right, then an additional 10ft ahead.
 
 #### Basic Shape
 
@@ -57,7 +56,7 @@ or
 # # # # # # #
 
 # # # # d # #
-# # # # # # #
+# # # #   # #
 ```
 or
 ```
@@ -66,7 +65,7 @@ or
 
 
 # # # # d # #
-# # # # # # #
+# # # #   # #
 ```
 or
 ```
@@ -108,9 +107,6 @@ or
 # #     # #
 # #     # #
 ```
-
-#### Configurations
-* Continue straight 20ft. Door to the right, then an additional 10ft ahead
 
 ### Passage 3
 
