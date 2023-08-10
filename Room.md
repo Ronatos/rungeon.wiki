@@ -109,11 +109,79 @@ Starting areas are a specific kind of room. There are a finite number of startin
 
 ### Starting Area 4
 
-#### Base Shape
+#### Base Shapes
+
+```
+# # # # # # # # # # # # # # # # # # # #
+# # # # # # # # # # # # # # # # # # # #
+# #                                 # #
+# #   # #   # #   # #   # #   # #   # #
+# #   # #   # #   # #   # #   # #   # #
+# #                                 # #
+# # # # # # # # # # # # # # # # # # # #
+# # # # # # # # # # # # # # # # # # # #
+```
+```
+# # # # # # # #
+# # # # # # # #
+# #         # #
+# #   # #   # #
+# #   # #   # #
+# #         # #
+# #   # #   # #
+# #   # #   # #
+# #         # #
+# #   # #   # #
+# #   # #   # #
+# #         # #
+# #   # #   # #
+# #   # #   # #
+# #         # #
+# #   # #   # #
+# #   # #   # #
+# #         # #
+# # # # # # # #
+# # # # # # # #
+```
 
 #### Configurations
+* Two passages will be added extending out in two cardinal directions from the room, one on each long wall.
+* Two doors will be added extending out in two cardinal directions from the room, one on each short wall.
+* Passages may be 5ft wide or 10ft wide and extend 10ft from the room.
 
-#### Example Shape
+#### Example Shapes
+```
+# # # # # # # # # # # # # # # #     # #
+# # # # # # # # # # # # # # # #     # #
+# #                                 # #
+  d   # #   # #   # #   # #   # #   # #
+# #   # #   # #   # #   # #   # #   # #
+# #                                 d  
+# # # # # # # # #   # # # # # # # # # #
+# # # # # # # # #   # # # # # # # # # #
+```
+```
+# # # #   # # #
+# # # # d # # #
+# #         # #
+# #   # #      
+# #   # #      
+# #         # #
+# #   # #   # #
+      # #   # #
+# #         # #
+# #   # #   # #
+# #   # #   # #
+# #         # #
+# #   # #   # #
+# #   # #   # #
+# #         # #
+# #   # #   # #
+# #   # #   # #
+# #         # #
+# # # d # # # #
+# # #   # # # #
+```
 
 ### Starting Area 5
 
