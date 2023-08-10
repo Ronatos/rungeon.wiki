@@ -1,4 +1,3 @@
-# Grid
 A Grid is a 1-dimensional vector of Nodes, which may be Rooms or Tiles. It constructs a new Grid structure with the given Node vector and number of columns.
 
 ### Fields
