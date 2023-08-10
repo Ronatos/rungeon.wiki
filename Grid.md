@@ -2,7 +2,7 @@
 A Grid is a 1-dimensional vector of Nodes, which may be Rooms or Tiles. It constructs a new Grid structure with the given Node vector and number of columns.
 
 ### Fields
-* `columns: usize` - The number of columns in the grid. Used to determine the number and length of columns and rows.
+* `columns: usize` - The number of columns in the grid. Used to determine the number and length of columns and rows. Note that there is no 0th column. For example: a grid with 1 column and a vector length of 3 has 3 rows of 1 value each. Vector indexing is handled internally.
 * `nodes: Vec<Node>` - A vector of Nodes, which makes up the grid. Nodes may either hold a Room or a Tile.
 
 ### Panics
@@ -36,20 +36,12 @@ g h i
 
 ### Display
 
-The Display function tells std::fmt how to display a grid on the screen. For each Tile in the grid, the Display function is called.
+The Display function tells std::fmt how to display a grid on the screen. For each Tile in the grid, the Display function is called. A grid is displayed in the following order:
 
 ```
-impl fmt::Display for Grid {
-    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
-        for (i, node) in self.nodes.iter().enumerate() {
-            if (i) % self.columns == 0 {
-                write!(f, "{}", "\n")?;
-            }
-            write!(f, "{}", node)?;
-        }
-        write!(f, "{}\n----------", "")
-    }
-}
+01 02 03
+04 05 06
+07 08 09
 ```
 
 ## enum Node
