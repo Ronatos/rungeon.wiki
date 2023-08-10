@@ -1,8 +1,8 @@
-# Grid
+# grid::Grid
 A Grid is a 1-dimensional vector of Nodes, which may be Rooms or Tiles. It constructs a new Grid structure with the given Node vector and number of columns.
 
 ### Fields
-* `columns: usize` - The number of columns in the grid. Used to determine the number and length of columns and rows. Note that there is no 0th column. For example: a grid with 1 column and a vector length of 3 has 3 rows of 1 value each. Vector indexing is handled internally.
+* `columns: usize` - The number of columns in the Grid. Used to determine the number and length of columns and rows. Note that there is no 0th column. For example: a Grid with 1 column and a vector length of 3 has 3 rows of 1 value each. Vector indexing is handled internally.
 * `nodes: Vec<Node>` - A vector of Nodes, which makes up the grid. Nodes may either hold a Room or a Tile.
 
 ### Panics
@@ -34,9 +34,9 @@ d e f
 g h i
 ```
 
-### Display
+### grid::Grid::Display()
 
-The Display function tells std::fmt how to display a grid on the screen. For each Tile in the grid, the Display function is called. A grid is displayed in the following order:
+The Display function tells std::fmt how to display a Grid on the screen. For each Tile in the Grid, the Display function is called. A Grid is displayed in the following order:
 
 ```
 01 02 03
@@ -44,14 +44,14 @@ The Display function tells std::fmt how to display a grid on the screen. For eac
 07 08 09
 ```
 
-## Node
-An enum specifying whether a Grid node is to be a Room or a Tile.
+## grid::Grid::Node
+An enum specifying whether a Grid Node is to be a Room or a Tile.
 
 ### Variants
 * `Room(Grid)` - The Room variant has an associated Grid structure. This is used to specify which room is being described.
 * `Tile(Tile)` - The Tile variant has an associated Tile structure. This is used to specify which tile is being described.
 
-### Display
+### grid::Grid::Node::Display()
 The Display function tells std::fmt how to display a node on the screen. Nodes must be "displayable" because the Grid Display method relies on displaying nodes.
 
 ```
@@ -64,12 +64,12 @@ impl fmt::Display for Node {
     }
 }
 ```
-# Tile
-A Tile is defined as a static part of the environment, and has the ability to exist "underneath" interactable objects such as a table, pile of gold, or a goblin. The floors and walls are examples of tiles. The tile's icon is printed if nothing is occupying it.
+# grid::tile::Tile
+A Tile is defined as a static part of the environment, and has the ability to exist "underneath" interactable objects such as a table, pile of gold, or a goblin. The floors and walls are examples of Tiles. The Tile's icon is printed if nothing is occupying it.
 
 ### Fields
-* `kind: TileKind` - The tile's true identity, despite what it looks like. The TileKind field is an enum because there are a limited number of tile types, and to allow performant comparisons.
-* `icon: TileIcon` - What is to be displayed when the tile is unoccupied. The Icon field is an enum because there are a limited number of icons that may be displayed, and they should be consistent in their meaning. The icon is not dependent upon the `kind` field, however. This is to allow cases such as secret doors.
+* `kind: TileKind` - The Tile's true identity, despite what it looks like. The TileKind field is an enum because there are a limited number of Tile types, and to allow performant comparisons.
+* `icon: TileIcon` - What is to be displayed when the Tile is unoccupied. The Icon field is an enum because there are a limited number of icons that may be displayed, and they should be consistent in their meaning. The icon is not dependent upon the `kind` field, however. This is to allow cases such as secret doors.
 
 ### Examples
 #### Example 1
@@ -80,9 +80,9 @@ pub struct Tile {
     icon: TileIcon::Wall
 }
 ```
-### Display
+### grid::tile::Tile::Display
 
-The Display function tells std::fmt how to display a tile on the screen. Tiles must be "displayable" because the Grid Display methods rely on displaying Tiles. Tile icons are displayed.
+The Display function tells std::fmt how to display a Tile on the screen. Tiles must be "displayable" because the Grid Display methods rely on displaying Tiles. Tile icons are displayed.
 
 ```
 impl fmt::Display for Tile {
@@ -92,14 +92,14 @@ impl fmt::Display for Tile {
 }
 ```
 
-## TileKind
-An enum specifying what kind of Tile is being referenced. This is considered the true nature of the tile, despite what it may appear to be.
+## grid::tile::Tile::TileKind
+An enum specifying what kind of Tile is being referenced. This is considered the true nature of the Tile, despite what it may appear to be.
 
-## TileIcon
-An enum specifying the type of icon that should be displayed when a tile is displayed. This is what is displayed on the screen, despite what it may actually be.
+## grid::tile::Tile::TileIcon
+An enum specifying the type of icon that should be displayed when a Tile is displayed. This is what is displayed on the screen, despite what it may actually be.
 
-### Display
-The Display function tells std::fmt how to display a tile on the screen. This is where the TileIcon variant is decoded to reveal what the icon actually looks like.
+### grid::tile::Tile::TileIcon::Display
+The Display function tells std::fmt how to display a Tile on the screen. This is where the TileIcon variant is decoded to reveal what the icon actually looks like.
 
 ```
 impl fmt::Display for TileIcon {
