@@ -228,7 +228,11 @@ or
 ### Starting Area 10
 
 #### Base Shape
-
-#### Configurations
-
-#### Example Shape
+```
+# #     # #
+# #     # #
+           
+           
+# #     # #
+# #     # #
+```
