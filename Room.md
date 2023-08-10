@@ -189,9 +189,62 @@ or
 
 #### Base Shape
 
+```
+# # # # # # # # # # # #
+# # # # # # # # # # # #
+# #                 # #
+# #                 # #
+# #                 # #
+# #                 # #
+# # # # # # # # # # # #
+# # # # # # # # # # # #
+```
+or
+```
+# # # # # # # #
+# # # # # # # #
+# #         # #
+# #         # #
+# #         # #
+# #         # #
+# #         # #
+# #         # #
+# #         # #
+# #         # #
+# # # # # # # #
+# # # # # # # #
+```
+
 #### Configurations
+* Four passages will be added extending out in each cardinal direction from the room, one on each wall.
+* Passages may be 5ft wide or 10ft wide and extend 10ft from the room.
 
 #### Example Shape
+```
+# # # # #     # # # # #
+# # # # #     # # # # #
+# #                 
+                    # #
+                    # #
+# #                 # #
+# # # # # # # # #   # #
+# # # # # # # # #   # #
+```
+or
+```
+# #   # # # # #
+# #   # # # # #
+# #         # #
+# #         # #
+# #            
+# #            
+# #         # #
+            # #
+            # #
+# #         # #
+# # # # #   # #
+# # # # #   # #
+```
 
 ### Starting Area 6
 
