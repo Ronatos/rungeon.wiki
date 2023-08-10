@@ -26,3 +26,38 @@ impl fmt::Display for Tile {
     }
 }
 ```
+
+# TileKind
+
+An enum specifying what kind of Tile is being referenced. This is considered the true nature of the tile, despite what it may appear to be.
+
+## Variants
+* `Floor` - This is used to specify that a tile is a floor tile.
+* `Wall` - This is used to specify that a tile is a wall tile.
+
+# TileIcon
+
+An enum specifying the type of icon that should be displayed when a tile is displayed. This is what is displayed on the screen, despite what it may actually be.
+
+## Variants
+* `Floor` - An empty space. " "
+* `Wall` - A number sign. "#"
+
+# TileIcon
+
+The Display function tells std::fmt how to display a tile on the screen. This is where the TileIcon variant is decoded to reveal what the icon actually looks like.
+
+## Display
+
+```
+impl fmt::Display for TileIcon {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        match self {
+            TileIcon::Door => write!(f, "{} ", "d"),
+            TileIcon::Floor => write!(f, "{} ", " "),
+            TileIcon::Wall => write!(f, "{} ", "#"),
+            TileIcon::Well => write!(f, "{} ", "w"),
+        }
+    }
+}
+```
