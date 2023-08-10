@@ -1,4 +1,4 @@
-# Tile
+# pub struct Tile
 
 A Tile is defined as a static part of the environment, and has the ability to exist "underneath" interactable objects such as a table, pile of gold, or a goblin. The floors and walls are examples of tiles. The tile's icon is printed if nothing is occupying it.
 
@@ -10,7 +10,7 @@ A Tile is defined as a static part of the environment, and has the ability to ex
 #### Example 1
 
 ```
-Tile {
+pub struct Tile {
     kind: TileKind::Wall,
     icon: TileIcon::Wall
 }
@@ -27,10 +27,10 @@ impl fmt::Display for Tile {
 }
 ```
 
-## TileKind
+## enum TileKind
 An enum specifying what kind of Tile is being referenced. This is considered the true nature of the tile, despite what it may appear to be.
 
-## TileIcon
+## enum TileIcon
 An enum specifying the type of icon that should be displayed when a tile is displayed. This is what is displayed on the screen, despite what it may actually be.
 
 ### Display
