@@ -313,9 +313,33 @@ or
 
 #### Base Shape
 
+```
+# # # # # # # #
+# # # # # # # #
+# #         # #
+# #         # #
+# #         # #
+# #         # #
+# # # # # # # #
+# # # # # # # #
+```
+
 #### Configurations
+* Door on 2 walls
+* Passage on 3rd wall
+* Secret door on 4th wall
 
 #### Example Shape
+```
+# #     # # # #
+# #     # # # #
+# #         # #
+# #         d      
+# #         # #
+# #         # #
+# # # d # # # #
+# # #   # # # #
+```
 
 ### Starting Area 9
 
