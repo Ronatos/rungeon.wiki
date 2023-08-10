@@ -22,9 +22,8 @@ Starting areas are a specific kind of room. There are a finite number of startin
 
 #### Configurations
 
-* Four passages will be added, one extending out of each cardinal direction from the room.
-* Passages may be 5ft wide or 10ft wide.
-* Passages extend 10ft from the room.
+* Four passages will be added, one extending out in each cardinal direction from the room.
+* Passages may be 5ft wide or 10ft wide and extend 10ft from the room.
 
 #### Example Shape
 ```
@@ -39,6 +38,127 @@ Starting areas are a specific kind of room. There are a finite number of startin
 ```
 
 ### Starting Area 2
-### Starting Area 2
-### Starting Area 2
-### Starting Area 2
+
+#### Base Shape
+
+```
+# # # # # # # #
+# # # # # # # #
+# #         # #
+# #         # #
+# #         # #
+# #         # #
+# # # # # # # #
+# # # # # # # #
+```
+
+#### Configurations
+* One passage will be added extending out in one cardinal direction from the room, chosen at random.
+* Passages may be 5ft wide or 10ft wide and extend 10ft from the room.
+* Two doors will be added extending out in two different cardinal directions from the room, chosen at random.
+* Doors and passages may not occupy the same walls.
+
+#### Example Shape
+```
+# #     # # # #
+# #     # # # #
+# #         # #
+# #         d  
+# #         # #
+# #         # #
+# # # d # # # #
+# # #   # # # #
+```
+
+### Starting Area 3
+
+#### Base Shape
+```
+# # # # # # # # # # # #
+# # # # # # # # # # # #
+# #                 # #
+# #                 # #
+# #                 # #
+# #                 # #
+# #                 # #
+# #                 # #
+# #                 # #
+# #                 # #
+# # # # # # # # # # # #
+# # # # # # # # # # # #
+```
+
+#### Configurations
+* Three doors will be added extending out in three different cardinal directions from the room, chosen at random.
+
+#### Example Shape
+```
+# # # # # #   # # # # #
+# # # # # # d # # # # #
+# #                 # #
+# #                 # #
+# #                 # #
+# #                 # #
+  d                 # #
+# #                 # #
+# #                 # #
+# #                 # #
+# # # # # # # # d # # #
+# # # # # # # #   # # #
+```
+
+### Starting Area 4
+
+#### Base Shape
+
+#### Configurations
+
+#### Example Shape
+
+### Starting Area 5
+
+#### Base Shape
+
+#### Configurations
+
+#### Example Shape
+
+### Starting Area 6
+
+#### Base Shape
+
+#### Configurations
+
+#### Example Shape
+
+### Starting Area 7
+
+#### Base Shape
+
+#### Configurations
+
+#### Example Shape
+
+### Starting Area 8
+
+#### Base Shape
+
+#### Configurations
+
+#### Example Shape
+
+### Starting Area 9
+
+#### Base Shape
+
+#### Configurations
+
+#### Example Shape
+
+### Starting Area 10
+
+#### Base Shape
+
+#### Configurations
+
+#### Example Shape
