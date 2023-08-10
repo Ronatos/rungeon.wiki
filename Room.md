@@ -2,9 +2,175 @@
 
 Rooms are Grids of Tiles. There are many different kinds of rooms, and they can be constructed in many different configurations.
 
+## Passages
+
+Passages are a specific kind of room. There are a finite number of passages, each with their own unique set of configurations available to them. Passages are used as connectors between other rooms in dungeons.
+
+### Passage 1
+
+#### Basic Shapes
+
+```
+# # # # # #
+# # # # # #
+           
+           
+# # # # # #
+# # # # # #
+```
+or
+```
+# # # # # #
+# # # # # #
+           
+# # # # # #
+# # # # # #
+```
+or
+```
+# #     # #
+# #     # #
+# #     # #
+# #     # #
+# #     # #
+# #     # #
+```
+or
+```
+# #   # #
+# #   # #
+# #   # #
+# #   # #
+# #   # #
+# #   # #
+```
+
+#### Configurations
+* Continue straight 30ft. No doors or side passages
+
+### Passage 2
+
+#### Basic Shape
+
+```
+# # # # # # #
+# # # # # # #
+
+# # # # d # #
+# # # # # # #
+```
+or
+```
+# # # # # # #
+# # # # # # #
+
+
+# # # # d # #
+# # # # # # #
+```
+or
+```
+# #   # #
+# #   # #
+# #   d  
+# #   # #
+# #   # #
+# #   # #
+# #   # #
+```
+or
+```
+# #     # #
+# #     # #
+# #     d  
+# #     # #
+# #     # #
+# #     # #
+# #     # #
+```
+or
+```
+# #   # #
+# #   # #
+# #   # #
+# #   # #
+  d   # #
+# #   # #
+# #   # #
+```
+or
+```
+# #     # #
+# #     # #
+# #     # #
+# #     # #
+  d     # #
+# #     # #
+# #     # #
+```
+
+#### Configurations
+* Continue straight 20ft. Door to the right, then an additional 10ft ahead
+
+### Passage 3
+
+#### Basic Shape
+
+#### Configurations
+
+#### Example Shape
+
+### Passage 4
+
+#### Basic Shape
+
+#### Configurations
+
+#### Example Shape
+
+### Passage 5
+
+#### Basic Shape
+
+#### Configurations
+
+#### Example Shape
+
+### Passage 6
+
+#### Basic Shape
+
+#### Configurations
+
+#### Example Shape
+
+### Passage 7
+
+#### Basic Shape
+
+#### Configurations
+
+#### Example Shape
+
+### Passage 8
+
+#### Basic Shape
+
+#### Configurations
+
+#### Example Shape
+
+### Passage 9
+
+#### Basic Shape
+
+#### Configurations
+
+#### Example Shape
+
 ## Starting Areas
 
-Starting areas are a specific kind of room. There are a finite number of starting areas, each with their own unique set of configurations available to them.
+Starting areas are a specific kind of room. There are a finite number of starting areas, each with their own unique set of configurations available to them. Starting Areas are used as the entrances to dungeons.
 
 ### Starting Area 1
 
