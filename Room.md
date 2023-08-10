@@ -121,6 +121,7 @@ Starting areas are a specific kind of room. There are a finite number of startin
 # # # # # # # # # # # # # # # # # # # #
 # # # # # # # # # # # # # # # # # # # #
 ```
+or
 ```
 # # # # # # # #
 # # # # # # # #
@@ -160,6 +161,7 @@ Starting areas are a specific kind of room. There are a finite number of startin
 # # # # # # # # #   # # # # # # # # # #
 # # # # # # # # #   # # # # # # # # # #
 ```
+or
 ```
 # # # #   # # #
 # # # # d # # #
