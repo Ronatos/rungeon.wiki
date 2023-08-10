@@ -43,7 +43,7 @@ The Display function tells std::fmt how to display a grid on the screen. For eac
 07 08 09
 ```
 
-## enum Node
+## Node
 An enum specifying whether a Grid node is to be a Room or a Tile.
 
 ### Variants
