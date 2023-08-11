@@ -107,20 +107,105 @@ or
 # #     # #
 # #     # #
 ```
+or
+```
+# #   # # # #
+# # d # # # #
+
+# # # # # # #
+# # # # # # #
+```
+or
+```
+# #   # # # #
+# # d # # # #
+
+
+# # # # # # #
+# # # # # # #
+```
 
 ### Passage 3
+Continue straight 20ft. Door to the left, then an additional 10ft ahead.
 
 #### Basic Shape
+```
+# # # #   # #
+# # # # d # #
 
-#### Configurations
+# # # # # # #
+# # # # # # #
+```
+or
+```
+# # # #   # #
+# # # # d # #
 
-#### Example Shape
+
+# # # # # # #
+# # # # # # #
+```
+or
+```
+# #   # #
+# #   # #
+  d   # #
+# #   # #
+# #   # #
+# #   # #
+# #   # #
+```
+or
+```
+# #     # #
+# #     # #
+  d     # #
+# #     # #
+# #     # #
+# #     # #
+# #     # #
+```
+or
+```
+# #   # #
+# #   # #
+# #   # #
+# #   # #
+# #   d  
+# #   # #
+# #   # #
+```
+or
+```
+# #     # #
+# #     # #
+# #     # #
+# #     # #
+# #     d  
+# #     # #
+# #     # #
+```
+or
+```
+# # # # # # #
+# # # # # # #
+
+# # d # # # #
+# #   # # # #
+```
+or
+```
+# # # # # # #
+# # # # # # #
+
+
+# # d # # # #
+# #   # # # #
+```
 
 ### Passage 4
 
 #### Basic Shape
-
-#### Configurations
 
 #### Example Shape
 
@@ -128,15 +213,11 @@ or
 
 #### Basic Shape
 
-#### Configurations
-
 #### Example Shape
 
 ### Passage 6
 
 #### Basic Shape
-
-#### Configurations
 
 #### Example Shape
 
@@ -144,23 +225,17 @@ or
 
 #### Basic Shape
 
-#### Configurations
-
 #### Example Shape
 
 ### Passage 8
 
 #### Basic Shape
 
-#### Configurations
-
 #### Example Shape
 
 ### Passage 9
 
 #### Basic Shape
-
-#### Configurations
 
 #### Example Shape
 
