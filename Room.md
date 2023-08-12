@@ -204,46 +204,261 @@ or
 ```
 
 ### Passage 4
+Continue straight 20ft. Passage ends in a door.
 
 #### Basic Shape
-
-#### Example Shape
+```
+# # # # # #
+# # # # # #
+        d  
+        d  
+# # # # # #
+# # # # # #
+```
+or
+```
+# # # # # #
+# # # # # #
+        d  
+# # # # # #
+# # # # # #
+```
+or
+```
+# #     # #
+# # d d # #
+# #     # #
+# #     # #
+# #     # #
+# #     # #
+```
+or
+```
+# #   # #
+# # d # #
+# #   # #
+# #   # #
+# #   # #
+# #   # #
+```
+or
+```
+# # # # # #
+# # # # # #
+  d        
+  d        
+# # # # # #
+# # # # # #
+```
+or
+```
+# # # # # #
+# # # # # #
+  d        
+# # # # # #
+# # # # # #
+```
+or
+```
+# #     # #
+# #     # #
+# #     # #
+# #     # #
+# # d d # #
+# #     # #
+```
+or
+```
+# #   # #
+# #   # #
+# #   # #
+# #   # #
+# # d # #
+# #   # #
+```
 
 ### Passage 5
+Continue straight 20ft, side passage to the right, then an additional 10ft ahead.
 
 #### Basic Shape
+```
+# #   # # # #
+# #   # # # #
 
-#### Example Shape
+# # # # # # #
+# # # # # # #
+```
+or
+```
+# #   # # # #
+# #   # # # #
+
+
+# # # # # # #
+# # # # # # #
+```
+or
+```
+# #     # # # #
+# #     # # # #
+
+# # # # # # # #
+# # # # # # # #
+```
+or
+```
+# #     # # # #
+# #     # # # #
+
+
+# # # # # # # #
+# # # # # # # #
+```
+or
+```
+# #   # #
+# #   # #
+# #      
+# #   # #
+# #   # #
+# #   # #
+# #   # #
+```
+or
+```
+# #     # #
+# #     # #
+# #        
+# #     # #
+# #     # #
+# #     # #
+# #     # #
+```
+or
+```
+# #   # #
+# #   # #
+# #      
+# #      
+# #   # #
+# #   # #
+# #   # #
+# #   # #
+```
+or
+```
+# #     # #
+# #     # #
+# #        
+# #        
+# #     # #
+# #     # #
+# #     # #
+# #     # #
+```
+or
+```
+# #   # #
+# #   # #
+# #   # #
+# #   # #
+      # #
+# #   # #
+# #   # #
+```
+or
+```
+# #     # #
+# #     # #
+# #     # #
+# #     # #
+        # #
+# #     # #
+# #     # #
+```
+or
+```
+# #   # #
+# #   # #
+# #   # #
+# #   # #
+      # #
+      # #
+# #   # #
+# #   # #
+```
+or
+```
+# #     # #
+# #     # #
+# #     # #
+# #     # #
+        # #
+        # #
+# #     # #
+# #     # #
+```
+or
+```
+# # # # # # #
+# # # # # # #
+
+# # # #   # #
+# # # #   # #
+```
+or
+```
+# # # # # # #
+# # # # # # #
+
+
+# # # #   # #
+# # # #   # #
+```
+or
+```
+# # # # # # # #
+# # # # # # # #
+
+# # # #     # #
+# # # #     # #
+```
+or
+```
+# # # # # # # #
+# # # # # # # #
+
+
+# # # #     # #
+# # # #     # #
+```
 
 ### Passage 6
+Continue straight 20ft, side passage to the left, then an additional 10ft ahead.
 
 #### Basic Shape
-
-#### Example Shape
 
 ### Passage 7
+Continue straight 20ft, comes to a dead end, and 10% chance of a secret door.
 
 #### Basic Shape
-
-#### Example Shape
 
 ### Passage 8
+Continue straight 20ft, then the passage turns left and continues 10ft.
 
 #### Basic Shape
-
-#### Example Shape
 
 ### Passage 9
+Continue straight 20ft, then the passage turns right and continues 10ft.
 
 #### Basic Shape
-
-#### Example Shape
 
 ## Starting Areas
 
 Starting areas are a specific kind of room. There are a finite number of starting areas, each with their own unique set of configurations available to them. Starting Areas are used as the entrances to dungeons.
 
 ### Starting Area 1
+Four passages will be added, one extending out in each cardinal direction from the room. Passages may be 5ft wide or 10ft wide and extend 10ft from the room.
 
 #### Base Shape
 ```
@@ -256,11 +471,6 @@ Starting areas are a specific kind of room. There are a finite number of startin
 # # # # # # # #
 # # # # # # # #
 ```
-
-#### Configurations
-
-* Four passages will be added, one extending out in each cardinal direction from the room.
-* Passages may be 5ft wide or 10ft wide and extend 10ft from the room.
 
 #### Example Shape
 ```
@@ -275,6 +485,7 @@ Starting areas are a specific kind of room. There are a finite number of startin
 ```
 
 ### Starting Area 2
+One passage will be added extending out in one cardinal direction from the room, chosen at random. Passages may be 5ft wide or 10ft wide and extend 10ft from the room. Two doors will be added extending out in two different cardinal directions from the room, chosen at random. Doors and passages may not occupy the same walls.
 
 #### Base Shape
 
@@ -288,12 +499,6 @@ Starting areas are a specific kind of room. There are a finite number of startin
 # # # # # # # #
 # # # # # # # #
 ```
-
-#### Configurations
-* One passage will be added extending out in one cardinal direction from the room, chosen at random.
-* Passages may be 5ft wide or 10ft wide and extend 10ft from the room.
-* Two doors will be added extending out in two different cardinal directions from the room, chosen at random.
-* Doors and passages may not occupy the same walls.
 
 #### Example Shape
 ```
@@ -308,6 +513,7 @@ Starting areas are a specific kind of room. There are a finite number of startin
 ```
 
 ### Starting Area 3
+Three doors will be added extending out in three different cardinal directions from the room, chosen at random.
 
 #### Base Shape
 ```
@@ -324,9 +530,6 @@ Starting areas are a specific kind of room. There are a finite number of startin
 # # # # # # # # # # # #
 # # # # # # # # # # # #
 ```
-
-#### Configurations
-* Three doors will be added extending out in three different cardinal directions from the room, chosen at random.
 
 #### Example Shape
 ```
@@ -345,6 +548,7 @@ Starting areas are a specific kind of room. There are a finite number of startin
 ```
 
 ### Starting Area 4
+Two passages will be added extending out in two cardinal directions from the room, one on each long wall. Two doors will be added extending out in two cardinal directions from the room, one on each short wall. Passages may be 5ft wide or 10ft wide and extend 10ft from the room.
 
 #### Base Shapes
 
@@ -382,11 +586,6 @@ or
 # # # # # # # #
 ```
 
-#### Configurations
-* Two passages will be added extending out in two cardinal directions from the room, one on each long wall.
-* Two doors will be added extending out in two cardinal directions from the room, one on each short wall.
-* Passages may be 5ft wide or 10ft wide and extend 10ft from the room.
-
 #### Example Shapes
 ```
 # # # # # # # # # # # # # # # #     # #
@@ -423,6 +622,7 @@ or
 ```
 
 ### Starting Area 5
+Four passages will be added extending out in each cardinal direction from the room, one on each wall. Passages may be 5ft wide or 10ft wide and extend 10ft from the room.
 
 #### Base Shape
 
@@ -451,10 +651,6 @@ or
 # # # # # # # #
 # # # # # # # #
 ```
-
-#### Configurations
-* Four passages will be added extending out in each cardinal direction from the room, one on each wall.
-* Passages may be 5ft wide or 10ft wide and extend 10ft from the room.
 
 #### Example Shape
 ```
@@ -484,6 +680,7 @@ or
 ```
 
 ### Starting Area 6
+Four passages will be added, extending out in each cardinal direction from the room, one on each wall. Passages may be 5ft wide or 10ft wide and extend 10ft from the room.
 
 #### Base Shape
 
@@ -497,10 +694,6 @@ or
 # # # # # # # #
 # # # # # # # #
 ```
-
-#### Configurations
-* Four passages will be added, extending out in each cardinal direction from the room, one on each wall.
-* Passages may be 5ft wide or 10ft wide and extend 10ft from the room.
 
 #### Example Shape
 ```
@@ -515,6 +708,7 @@ or
 ```
 
 ### Starting Area 7
+Four passages will be added, extending out in each cardinal direction from the room, one on each wall. Passages may be 5ft wide or 10ft wide and extend 10ft from the room. One well (w) will be added to a Tile in the center of the room
 
 #### Base Shape
 
@@ -528,11 +722,6 @@ or
 # # # # # # # #
 # # # # # # # #
 ```
-
-#### Configurations
-* Four passages will be added, extending out in each cardinal direction from the room, one on each wall.
-* Passages may be 5ft wide or 10ft wide and extend 10ft from the room.
-* One well (w) will be added to a Tile in the center of the room
 
 #### Example Shape
 ```
@@ -547,6 +736,7 @@ or
 ```
 
 ### Starting Area 8
+Door on 2 walls. Passage on 3rd wall. Secret door on 4th wall
 
 #### Base Shape
 
@@ -560,11 +750,6 @@ or
 # # # # # # # #
 # # # # # # # #
 ```
-
-#### Configurations
-* Door on 2 walls
-* Passage on 3rd wall
-* Secret door on 4th wall
 
 #### Example Shape
 ```
